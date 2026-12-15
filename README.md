@@ -10,6 +10,6 @@ infrastructure systems. 11+ years operating distributed systems at scale.
 - Distributed storage — Ceph clusters at 2PB+ scale
 - API-first infra — FastAPI services replacing queue-driven provisioning
 
-**Stack:** Python · Rust (learning) · Kubernetes · Terraform · Prometheus · Ceph · OpenStack
+**Stack:** Python · Kubernetes · Terraform · Prometheus · Ceph · OpenStack
 
 **Contact:** [LinkedIn](https://linkedin.com/in/eugen-mikhailenko) · e.p.mihailenko@gmail.com
